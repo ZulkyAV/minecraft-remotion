@@ -1,0 +1,30 @@
+{
+  "name": "minecraft-2-5d-reconstruction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rekonstruksi video referensi 17,5 detik menjadi animasi Minecraft 2.5D (Remotion + Three.js)",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render MinecraftReconstruction out/minecraft-reconstruction.mp4 --gl=angle --concurrency=2",
+    "still": "remotion still MinecraftReconstruction out/frame.png --frame=270 --gl=angle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@remotion/cli": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/three": "^0.169.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}
